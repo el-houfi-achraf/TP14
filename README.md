@@ -2,6 +2,8 @@
 
 Petit projet Android (Kotlin) qui consomme un service SOAP pour gérer des comptes (liste, création, suppression). Ce README explique comment configurer, compiler, déployer, déboguer et résoudre les erreurs courantes (problèmes de sérialisation SOAP, namespace, trafic HTTP clair).
 
+https://github.com/user-attachments/assets/d189a291-04f3-4d27-870e-432e3a2d0ca5
+
 ## Aperçu
 - Application Android native (Kotlin) avec une UI basée sur Material Components.
 - Utilise ksoap2 (`com.google.code.ksoap2-android:ksoap2-android:3.6.4`) pour communiquer avec un service SOAP local.
