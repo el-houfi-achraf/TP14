@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">SOAPCompteApp</string>
+    <string name="nouveau_compte">Nouveau compte</string>
+    <string name="solde">Solde</string>
+    <string name="courant">COURANT</string>
+    <string name="epargne">EPARGNE</string>
+    <string name="annuler">Annuler</string>
+    <string name="ajouter">Ajouter</string>
+    <string name="modifier">Modifier</string>
+    <string name="supprimer">Supprimer</string>
+    <string name="compte_num">Compte N° %1$d</string>
+    <string name="solde_format">%1$.2f DH</string>
+    <string name="date_format">%1$td/%1$tm/%1$tY</string>
+</resources>
